@@ -1,0 +1,7 @@
+{
+  "package": "davinci-resolve-studio-lut-pro",
+  "target": "DaVinci Resolve Studio 19 Neural Engine, OFX & LUT Pack",
+  "version": "v2.3.0",
+  "arch": "x86_64",
+  "salt": "c4b994"
+}
